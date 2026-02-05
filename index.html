@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>SS·SENJI White Casual Shoes — $49.99</title>
+  <meta name="description" content="SS·SENJI white casual shoes — sleek everyday sneakers with subtle black & grey accents. Comfortable, stylish, and perfect for casual wear." />
+  <meta property="og:title" content="SS·SENJI White Casual Shoes" />
+  <meta property="og:description" content="Sleek everyday sneakers with subtle black & grey accents. Comfortable, stylish, and perfect for casual wear." />
+  <meta property="og:image" content="https://i.imgur.com/9uERh2G.jpg" />
+  <meta property="og:type" content="product" />
+  <link rel="preconnect" href="https://i.imgur.com" crossorigin>
+  <style>
+    :root{
+      --bg:#f5f5f5;
+      --card:#fff;
+      --text:#222;
+      --muted:#555;
+      --accent:#27ae60;
+      --accent-dark:#219150;
+      --radius:10px;
+      --max-width:900px;
+      --gap:40px;
+      --shadow:0 0 15px rgba(0,0,0,.08);
+    }
+    html,body{height:100%}
+    body{
+      font-family:system-ui,-apple-system,"Segoe UI",Roboto, "Helvetica Neue", Arial;
+      background:var(--bg);
+      margin:0;
+      padding:24px;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      min-height:100vh;
+      color:var(--text);
+      -webkit-font-smoothing:antialiased;
+    }
+    .container{
+      background:var(--card);
+      max-width:var(--max-width);
+      width:100%;
+      box-shadow:var(--shadow);
+      border-radius:var(--radius);
+      padding:20px;
+      display:flex;
+      gap:var(--gap);
+      align-items:center;
+    }
+    .product-image{flex:1;min-width:220px}
+    .product-image figure{margin:0}
+    .product-image img{
+      width:100%;
+      height:auto;
+      border-radius:var(--radius);
+      box-shadow:0 4px 8px rgba(0,0,0,0.08);
+      display:block;
+    }
+    .product-details{flex:1;min-width:220px}
+    h1{margin:0 0 .5rem;font-size:1.75rem}
+    p.lead{margin:.4rem 0 1rem;color:var(--muted);line-height:1.45;font-size:1.05rem}
+    .price{
+      margin-top:8px;
+      font-size:1.35rem;
+      color:var(--accent);
+      font-weight:700;
+    }
+    .meta{margin-top:10px;color:var(--muted);font-size:.95rem}
+    .btn{
+      margin-top:18px;
+      padding:12px 22px;
+      background:var(--accent);
+      color:#fff;
+      border:0;
+      border-radius:8px;
+      font-weight:600;
+      font-size:1rem;
+      cursor:pointer;
+      transition:background-color .18s ease, transform .08s ease;
+      display:inline-flex;
+      align-items:center;
+      gap:.6rem;
+    }
+    .btn:hover{background:var(--accent-dark)}
+    .btn:active{transform:translateY(1px)}
+    .btn:focus{outline:3px solid rgba(39,174,96,.18);outline-offset:3px}
+    @media (max-width:650px){
+      .container{flex-direction:column;gap:20px;padding:18px}
+      .product-details{text-align:center}
+      h1{font-size:1.5rem}
+    }
+    /* Accessibility niceties */
+    :focus:not(:focus-visible){outline: none}
+    @media (prefers-reduced-motion:reduce){
+      .btn{transition:none}
+    }
+  </style>
+
+  <!-- Structured data (basic) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org/",
+    "@type": "Product",
+    "name": "SS·SENJI White Casual Shoes",
+    "image": "https://i.imgur.com/9uERh2G.jpg",
+    "description": "Sleek white casual shoes with subtle black & grey accents. Comfortable and ideal for everyday wear.",
+    "brand": {
+      "@type": "Brand",
+      "name": "SS·SENJI"
+    },
+    "offers": {
+      "@type": "Offer",
+      "priceCurrency": "USD",
+      "price": "49.99",
+      "availability": "https://schema.org/InStock"
+    }
+  }
+  </script>
+</head>
+<body>
+  <main class="container" id="product">
+    <article class="product-image" aria-labelledby="product-title">
+      <figure>
+        <!-- Replace / add responsive variants in srcset with real files when available -->
+        <img
+          src="https://i.imgur.com/9uERh2G.jpg"
+          srcset="https://i.imgur.com/9uERh2G.jpg 800w"
+          sizes="(max-width:650px) 90vw, 45vw"
+          alt="SS·SENJI white casual shoe on a neutral background, showing side profile"
+          loading="lazy"
+          decoding="async"
+        />
+        <figcaption class="sr-only" style="display:none">SS·SENJI white casual shoes</figcaption>
+      </figure>
+    </article>
+
+    <section class="product-details">
+      <h1 id="product-title">SS·SENJI White Casual Shoes</h1>
+      <p class="lead">Experience style and comfort with the SS·SENJI white casual shoes. Featuring a sleek white design with subtle black and grey accents, these shoes are perfect for everyday wear, casual outings, or adding a clean look to your outfit.</p>
+
+      <div class="price" aria-hidden="false" role="text">
+        <span itemprop="price" content="49.99">$49.99</span>
+      </div>
+
+      <div class="meta" aria-hidden="true">Free standard shipping on orders over $50</div>
+
+      <button
+        class="btn"
+        type="button"
+        id="add-to-cart"
+        aria-label="Add SS·SENJI White Casual Shoes to cart"
+        aria-pressed="false"
+      >
+        <!-- simple textual button; replace with icon if desired -->
+        Add to Cart
+      </button>
+    </section>
+  </main>
+
+  <script>
+    // Minimal JS to toggle aria-pressed and show ephemeral feedback.
+    (function(){
+      const btn = document.getElementById('add-to-cart');
+      btn.addEventListener('click', () => {
+        btn.setAttribute('aria-pressed', 'true');
+        const prev = btn.textContent;
+        btn.textContent = 'Added ✓';
+        setTimeout(() => {
+          btn.setAttribute('aria-pressed', 'false');
+          btn.textContent = prev;
+        }, 1800);
+        // TODO: integrate with real cart API here
+      });
+    })();
+  </script>
+</body>
+</html>
